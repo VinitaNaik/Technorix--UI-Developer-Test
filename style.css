@@ -1,0 +1,213 @@
+
+body {
+  background: #f8f9fa;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 960px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  overflow: hidden;
+}
+
+/* sidebar */
+.sidebar-menu {
+  width: 240px;
+  padding: 40px 28px;
+  border-right: 1px solid #f1f1f1;
+  background: #fff;
+}
+
+.sidebar-menu h1 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.sidebar-menu p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.menu-title {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #9ca3af;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.menu-title::before {
+  content: "";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #e5e7eb;
+  margin-right: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  background: #fff;
+  color: #9ca3af;
+}
+
+.menu-title.info {
+  color: #00c48c;
+  font-weight: 600;
+}
+.menu-title.info::before {
+  content: "1";
+  background: #00c48c;
+  color: #fff;
+  border-color: #00c48c;
+}
+.menu-title.marriage::before { content: "2"; }
+.menu-title.children::before { content: "3"; }
+.menu-title.profession::before { content: "4"; }
+.menu-title.nri::before { content: "5"; }
+
+/* form */
+.form-section {
+  flex: 1;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* heading */
+.personal-data h1,
+.residence-info h1 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.personal-data p,
+.residence-info p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 22px;
+}
+
+/* picture */
+.profile-pic {
+  display: flex;
+  align-items: center;
+  margin-bottom: 28px;
+}
+.profile-pic img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1px solid #e5e7eb;
+  margin-right: 16px;
+}
+.profile-pic button {
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 10px;
+}
+.edit-pic { color: #0098ee; }
+.remove-pic { color: #ef4444; }
+
+/* form fields */
+.form-group {
+  margin-bottom: 20px;
+}
+label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 6px;
+  display: block;
+}
+input,
+select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fafbfc;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.15s ease;
+}
+input:focus,
+select:focus {
+  border-color: #00c48c;
+  background: #fff;
+}
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+.form-row .form-group {
+  flex: 1;
+}
+
+/* radio buttons */
+.form-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.form-check input {
+  margin: 0;
+  accent-color: #00c48c;
+  transform: translateY(1px);
+}
+
+/* section spacing */
+.residence-info {
+  margin-top: 40px;
+}
+
+/* buttons */
+.form-actions {
+  text-align: right;
+  margin-top: 32px;
+}
+.cancel-btn,
+.save-btn {
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+.cancel-btn {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+  margin-right: 10px;
+}
+.save-btn {
+  background: #00c48c;
+  color: #fff;
+  border: none;
+  transition: background 0.2s;
+}
+.save-btn:hover {
+  background: #009e70;
+}
